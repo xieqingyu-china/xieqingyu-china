@@ -29,6 +29,40 @@
 
 > 先跑通，再深入；先留下证据，再展开叙事。
 
+## 合作商与产品
+
+<p align="center">
+  <strong>把品牌需求、硬件边界和实际工作流接在同一条工程链路上</strong><br>
+  工程协作 · 本地 AI · 系统适配 · 可复现交付
+</p>
+
+| 合作商 | 合作产品 | 我负责的工作 | 当前状态 |
+| --- | --- | --- | --- |
+| **机械革命 MECHREVO** | 极光 X 2025 | OpenCore EFI、1401/NVIDIA 图形链路、功能矩阵、恢复入口与 SHA-256 校验 | 已发布 |
+| **通义千问 / Qwen** | Qwen-Image 2.1 Turbo | 8 GB 显存本地化部署、智能体技能、分辨率与重绘强度实测、故障处理 | 已发布 |
+
+<p align="center">
+  <a href="https://github.com/xieqingyu-china/Mechrevo-Aurora-X-2025-EFI">
+    <img src="./assets/partner-mechrevo.png" width="100%" alt="谢清宇工作室与机械革命合作图">
+  </a>
+</p>
+
+<p align="center">
+  <sub><strong>机械革命 × 谢清宇工作室</strong> · 让移动工作站真正进入 macOS 工作流</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/xieqingyu-china/image-2.1-turbo-agent-skill">
+    <img src="./assets/partner-qwen-image-2-1.png" width="100%" alt="谢清宇工作室与千问图像 2.1 合作图">
+  </a>
+</p>
+
+<p align="center">
+  <sub><strong>Qwen-Image 2.1 × 谢清宇工作室</strong> · 把消费级显卡上的图像生成做成可交付能力</sub>
+</p>
+
+> 以上合作以公开项目、联合视觉和已完成的技术协作为依据；每项成果都给出代码、方法、数据边界或恢复路径，说明与验证分开呈现。
+
 ## 公开项目
 
 <p align="center">
