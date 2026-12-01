@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="谢清宇 / NikeXie：把复杂系统做成可验证的产品">
+  <img src="./assets/profile-hero-formal.svg" width="100%" alt="谢清宇 / NikeXie：把复杂系统做成可验证的产品">
 </p>
 
 <h1 align="center">谢清宇 · NikeXie</h1>
@@ -66,7 +66,7 @@
 ## 公开项目
 
 <p align="center">
-  <img src="./assets/project-showcase.svg" width="100%" alt="谢清宇工作室公开项目：极光 X 2025 OpenCore EFI 与千问图像 2.1 Turbo 本地技能">
+  <img src="./assets/project-showcase-formal.svg" width="100%" alt="谢清宇工作室公开项目：极光 X 2025 OpenCore EFI 与千问图像 2.1 Turbo 本地技能">
 </p>
 
 ### 01 · 机械革命极光 X 2025 OpenCore EFI
@@ -96,7 +96,7 @@
 ## 工作室地图
 
 <p align="center">
-  <img src="./assets/studio-directions.svg" width="100%" alt="谢清宇工作室的四个创作方向：产品工程、本地 AI、系统适配、互动内容">
+  <img src="./assets/studio-directions-formal.svg" width="100%" alt="谢清宇工作室的四个创作方向：产品工程、本地 AI、系统适配、互动内容">
 </p>
 
 | 方向 | 正在做的事 |

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680">
+  <defs>
+    <pattern id="direction-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#EDF2F7" stroke-width="1"/>
+    </pattern>
+    <filter id="direction-shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#315A80" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1600" height="680" rx="0" fill="#F8FAFD" stroke="none" stroke-width="1"/>
+  <rect x="0" y="0" width="1600" height="680" rx="0" fill="url(#direction-grid)" stroke="none" stroke-width="1"/>
+  <rect x="0" y="0" width="1600" height="7" rx="0" fill="#286BC8" stroke="none" stroke-width="1"/>
+  <text x="62" y="70" fill="#286BC8" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="18" font-weight="700" text-anchor="start" opacity="1" letter-spacing="1.5">工作室地图 / WHAT I BUILD</text>
+  <text x="62" y="126" fill="#10243A" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="42" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">从产品逻辑到系统底层，再到内容表达</text>
+  <text x="62" y="164" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="21" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">四条工作线共享同一套方法：先跑通，再深入，用证据把结果交付出去。</text>
+  <text x="1538" y="86" fill="#6A8197" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="20" font-weight="700" text-anchor="end" opacity="1" letter-spacing="0">谢清宇工作室</text>
+  <text x="1538" y="122" fill="#8395A7" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="15" font-weight="700" text-anchor="end" opacity="1" letter-spacing="1.2">04 DIRECTIONS</text>
+
+  <g filter="url(#direction-shadow)">
+    <rect x="60" y="196" width="340" height="354" rx="22" fill="#FFFFFF" stroke="#D5E2ED" stroke-width="1.1"/><rect x="432" y="196" width="340" height="354" rx="22" fill="#FFFFFF" stroke="#D5E2ED" stroke-width="1.1"/><rect x="804" y="196" width="340" height="354" rx="22" fill="#FFFFFF" stroke="#D5E2ED" stroke-width="1.1"/><rect x="1176" y="196" width="340" height="354" rx="22" fill="#FFFFFF" stroke="#D5E2ED" stroke-width="1.1"/>
+  </g>
+  <rect x="60" y="196" width="340" height="5" rx="2" fill="#286BC8" stroke="none" stroke-width="1"/><rect x="432" y="196" width="340" height="5" rx="2" fill="#286BC8" stroke="none" stroke-width="1"/><rect x="804" y="196" width="340" height="5" rx="2" fill="#286BC8" stroke="none" stroke-width="1"/><rect x="1176" y="196" width="340" height="5" rx="2" fill="#286BC8" stroke="none" stroke-width="1"/>
+
+  <text x="88" y="250" fill="#7F93A5" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="20" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">01</text>
+  <text x="88" y="306" fill="#10243A" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="34" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">产品工程</text>
+  <text x="88" y="348" fill="#395873" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="600" text-anchor="start" opacity="1" letter-spacing="0">Boss Buddy / BossBuddy Pro</text>
+  <text x="88" y="397" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">桌面客户端、CLI、网站与</text>
+  <text x="88" y="425" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">品牌工具链。</text>
+  <text x="88" y="504" fill="#286BC8" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start" opacity="1" letter-spacing="0.8">PRODUCT / SHIP</text>
+
+  <text x="460" y="250" fill="#7F93A5" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="20" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">02</text>
+  <text x="460" y="306" fill="#10243A" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="34" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">本地 AI</text>
+  <text x="460" y="348" fill="#395873" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="600" text-anchor="start" opacity="1" letter-spacing="0">Qwen Image / 本地模型</text>
+  <text x="460" y="397" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">量化部署、智能体技能、</text>
+  <text x="460" y="425" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">可复现的实测与图表。</text>
+  <text x="460" y="504" fill="#286BC8" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start" opacity="1" letter-spacing="0.8">LOCAL / MEASURE</text>
+
+  <text x="832" y="250" fill="#7F93A5" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="20" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">03</text>
+  <text x="832" y="306" fill="#10243A" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="34" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">系统适配</text>
+  <text x="832" y="348" fill="#395873" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="600" text-anchor="start" opacity="1" letter-spacing="0">OpenCore / 1401 / Windows</text>
+  <text x="832" y="397" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">硬件识别、驱动链路、</text>
+  <text x="832" y="425" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">脱敏配置与恢复设计。</text>
+  <text x="832" y="504" fill="#286BC8" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start" opacity="1" letter-spacing="0.8">SYSTEM / VERIFY</text>
+
+  <text x="1204" y="250" fill="#7F93A5" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="20" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">04</text>
+  <text x="1204" y="306" fill="#10243A" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="34" font-weight="800" text-anchor="start" opacity="1" letter-spacing="0">互动内容</text>
+  <text x="1204" y="348" fill="#395873" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="600" text-anchor="start" opacity="1" letter-spacing="0">造物岛 / 雾港航线</text>
+  <text x="1204" y="397" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">HTML 游戏、短视频、</text>
+  <text x="1204" y="425" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">3D 打印与视觉叙事。</text>
+  <text x="1204" y="504" fill="#286BC8" font-family="'Cascadia Code','SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="14" font-weight="700" text-anchor="start" opacity="1" letter-spacing="0.8">CREATE / STORY</text>
+
+  <path d="M62 596H1538" stroke="#D5E2ED"/>
+  <text x="62" y="635" fill="#536B82" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="18" font-weight="400" text-anchor="start" opacity="1" letter-spacing="0">有些项目仍在本地迭代，因此只呈现方向与已验证结果，不制造虚假链接。</text>
+  <text x="1538" y="635" fill="#286BC8" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" font-weight="700" text-anchor="end" opacity="1" letter-spacing="0">先跑通，再深入。</text>
+</svg>
