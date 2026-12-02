@@ -64,7 +64,7 @@
 
 <p align="center">
   <a href="https://github.com/xieqingyu-china/HP-ProBook-440-G8-1401-MX450-EFI">
-    <img src="./assets/partner-hp-probook-440-g8.png" width="100%" alt="谢清宇工作室与 HP ProBook 440 G8 的 1401 / NullMoth MX450 实机适配展示图">
+    <img src="./assets/partner-hp-probook-440-g8.png" width="100%" alt="谢清宇工作室与 HP 合作图">
   </a>
 </p>
 
