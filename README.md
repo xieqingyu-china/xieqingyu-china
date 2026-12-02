@@ -40,6 +40,7 @@
 | --- | --- | --- | --- |
 | **机械革命 MECHREVO** | 极光 X 2025 | OpenCore EFI、1401/NVIDIA 图形链路、功能矩阵、恢复入口与 SHA-256 校验 | 已发布 |
 | **通义千问 / Qwen** | Qwen-Image 2.1 Turbo | 8 GB 显存本地化部署、智能体技能、分辨率与重绘强度实测、故障处理 | 已发布 |
+| **HP ProBook** | 440 G8 × MX450 | 无 MUX 双显卡实测、OpenCore EFI、NullMoth 驱动边界、诊断与性能数据 | 已发布 |
 
 <p align="center">
   <a href="https://github.com/xieqingyu-china/Mechrevo-Aurora-X-2025-EFI">
@@ -61,12 +62,22 @@
   <sub><strong>Qwen-Image 2.1 × 谢清宇工作室</strong> · 把消费级显卡上的图像生成做成可交付能力</sub>
 </p>
 
-> 以上合作以公开项目、联合视觉和已完成的技术协作为依据；每项成果都给出代码、方法、数据边界或恢复路径，说明与验证分开呈现。
+<p align="center">
+  <a href="https://github.com/xieqingyu-china/HP-ProBook-440-G8-1401-MX450-EFI">
+    <img src="./assets/partner-hp-probook-440-g8.png" width="100%" alt="谢清宇工作室与 HP ProBook 440 G8 的 1401 / NullMoth MX450 实机适配展示图">
+  </a>
+</p>
+
+<p align="center">
+  <sub><strong>HP ProBook 440 G8 × 谢清宇工作室</strong> · 把无 MUX 双显卡边界做成可复核的实机记录</sub>
+</p>
+
+> 以上项目以公开产品场景、联合视觉与已完成的技术协作为依据；社区适配不等于厂商认证，每项成果都给出代码、方法、数据边界或恢复路径。
 
 ## 公开项目
 
 <p align="center">
-  <img src="./assets/project-showcase-formal.svg" width="100%" alt="谢清宇工作室公开项目：极光 X 2025 OpenCore EFI 与千问图像 2.1 Turbo 本地技能">
+  <img src="./assets/project-showcase-formal.svg" width="100%" alt="谢清宇工作室公开项目：极光 X 2025 OpenCore EFI、千问图像 2.1 Turbo 本地技能与 HP ProBook 440 G8 MX450 EFI">
 </p>
 
 ### 01 · 机械革命极光 X 2025 OpenCore EFI
@@ -92,6 +103,18 @@
 
 [查看仓库](https://github.com/xieqingyu-china/image-2.1-turbo-agent-skill) ·
 [实测汇总](https://github.com/xieqingyu-china/image-2.1-turbo-agent-skill/blob/main/benchmark-results/summary.md)
+
+### 03 · HP ProBook 440 G8 MX450 OpenCore EFI
+
+面向 **HP ProBook 440 G8、i5-1135G7、Iris Xe 与 MX450** 的 macOS 实机适配记录。仓库完整保留脱敏 EFI、系统扫描、硬件/性能原始报告、兼容性矩阵和 NullMoth 驱动状态。
+
+- 已验证启动、内屏输出、NullMoth 四个 kext 加载与设备识别
+- 当前边界：MX450 无显示头，Metal 不可用，HDMI 无画面
+- `nmhybrid=1` 实验曾触发内核崩溃，已在稳定快照中移除
+- 明确区分“驱动已加载”和“Metal 设备可用”，不把系统流畅度伪装成 GPU 跑分
+
+[查看仓库](https://github.com/xieqingyu-china/HP-ProBook-440-G8-1401-MX450-EFI) ·
+[实机报告](https://github.com/xieqingyu-china/HP-ProBook-440-G8-1401-MX450-EFI/blob/main/docs/TEST-REPORT.md)
 
 ## 工作室地图
 
